@@ -1,0 +1,57 @@
+what,value
+all: labelled windows,106800.0
+all: recordings,17089.0
+all: patients,1950.0
+all: least votes,1.0
+all: most votes,28.0
+few: labelled windows,66854.0
+few: recordings,11900.0
+few: patients,1794.0
+few: least votes,1.0
+few: most votes,7.0
+many: labelled windows,39946.0
+many: recordings,5939.0
+many: patients,1063.0
+many: least votes,10.0
+many: most votes,28.0
+windows with exactly 3 votes,51867.0
+windows with different votes,20183.0
+few: agreement of two readers,0.744
+many: agreement of two readers,0.5907
+"three votes unanimous, real",0.7366
+"three votes unanimous, drawn from many",0.4356
+"seizure: share of votes, few",0.3176
+"seizure: share of votes, many",0.0521
+"seizure: unanimous, real",0.9068
+"seizure: unanimous, drawn",0.285
+"lpd: share of votes, few",0.1261
+"lpd: share of votes, many",0.1888
+"lpd: unanimous, real",0.4538
+"lpd: unanimous, drawn",0.4378
+"gpd: share of votes, few",0.0659
+"gpd: share of votes, many",0.1231
+"gpd: unanimous, real",0.3839
+"gpd: unanimous, drawn",0.3881
+"lrda: share of votes, few",0.0679
+"lrda: share of votes, many",0.0826
+"lrda: unanimous, real",0.5114
+"lrda: unanimous, drawn",0.1895
+"grda: share of votes, few",0.1211
+"grda: share of votes, many",0.088
+"grda: unanimous, real",0.8536
+"grda: unanimous, drawn",0.2245
+"other: share of votes, few",0.3015
+"other: share of votes, many",0.4654
+"other: unanimous, real",0.6306
+"other: unanimous, drawn",0.5181
+"noise floor of the KL score, many",0.0876
+KL score of a panel of 0,0.8572
+KL score of a panel of 1,0.5831
+KL score of a panel of 2,0.4614
+KL score of a panel of 3,0.3897
+KL score of a panel of 4,0.3436
+KL score of a panel of 5,0.3118
+KL score of a panel of 6,0.286
+KL score of a panel of 7,0.2663
+KL score of a panel of 8,0.2529
+KL score of a panel of 9,0.243
