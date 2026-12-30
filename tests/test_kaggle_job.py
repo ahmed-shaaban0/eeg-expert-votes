@@ -1,3 +1,7 @@
+import io
+import zipfile
+from types import SimpleNamespace
+
 import pytest
 
 pytest.importorskip("kagglesdk")
@@ -20,3 +24,24 @@ def test_the_script_names_the_commit_it_runs():
     )
     compile(text, "stub", "exec")
     assert "r@abc" in text and "'--seed', '1'" in text
+
+
+def test_without_token_and_stored_sign_in_the_requests_carry_none(monkeypatch, tmp_path):
+    monkeypatch.delenv("KAGGLE_API_TOKEN", raising=False)
+    monkeypatch.setattr(kaggle_job.Path, "home", lambda: tmp_path)
+    monkeypatch.setattr(kaggle_job, "KaggleClient", lambda: "plain client")
+    assert kaggle_job.connect() == "plain client"
+
+
+@pytest.mark.parametrize("zipped", [True, False])
+def test_a_downloaded_file_is_unpacked_if_needed(tmp_path, zipped):
+    content = b"a,b\n1,2\n"
+    if zipped:
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as archive:
+            archive.writestr("train.csv", content)
+        content = buffer.getvalue()
+    api = SimpleNamespace(download_data_file=lambda request: SimpleNamespace(content=content))
+    client = SimpleNamespace(competitions=SimpleNamespace(competition_api_client=api))
+    target = kaggle_job.download(client, "train.csv", tmp_path)
+    assert target.read_bytes() == b"a,b\n1,2\n"
