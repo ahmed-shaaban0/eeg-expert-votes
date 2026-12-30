@@ -4,6 +4,7 @@ import pytest
 from eegvotes.signals import (
     BIPOLAR,
     ELECTRODES,
+    LIMIT,
     RATE,
     bipolar,
     fill_gaps,
@@ -62,7 +63,7 @@ def test_gaps_are_filled_in_every_memory_order():
 def test_prepared_window_keeps_slow_waves_and_loses_mains_noise():
     time = np.arange(60 * RATE) / RATE
     slow, mains = np.sin(2 * np.pi * 10 * time), np.sin(2 * np.pi * 60 * time)
-    window = prepare(100 * np.stack([slow, mains]) + 500, [4])[0] * 0.1 - 500
+    window = prepare(100 * np.stack([slow, mains]) + 500, [4])[0].astype(float)
     middle = window[:, 500:4500]
     assert middle[0].std() * 2**0.5 == pytest.approx(100, abs=0.5)  # no sample hits the peak
     assert np.abs(middle[1]).max() < 1
@@ -72,11 +73,21 @@ def test_prepared_window_starts_at_the_offset():
     time = np.arange(70 * RATE) / RATE
     bump = 200 * np.exp(-(((time - 21.0) / 0.05) ** 2))
     windows = prepare(bump[None], [0, 6, 20])
-    assert windows.shape == (3, 1, 5000) and windows.dtype == np.int16
+    assert windows.shape == (3, 1, 5000) and windows.dtype == np.float16
     assert list(windows[:, 0].argmax(-1)) == [2100, 1500, 100]
 
 
 def test_prepared_window_limits_huge_values():
     signals = np.zeros((1, 50 * RATE))
     signals[0, 5000:5400] = 1e6
-    assert prepare(signals, [0]).max() == 32767
+    assert prepare(signals, [0]).max() == np.float16(LIMIT)
+
+
+def test_a_large_swing_of_two_electrodes_keeps_their_difference():
+    time = np.arange(50 * RATE) / RATE
+    swing = 20000 * np.sin(2 * np.pi * 0.2 * time)
+    wave = 50 * np.sin(2 * np.pi * 3 * time)
+    window = prepare(np.stack([swing + wave, swing]), [0])[0].astype(float)
+    difference = window[0] - window[1]
+    expected = prepare(wave[None], [0])[0, 0].astype(float)
+    assert np.abs(difference - expected)[500:4500].max() < 20

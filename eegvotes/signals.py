@@ -5,7 +5,7 @@ from scipy.signal import resample_poly
 
 RATE = 200  # samples per second in the competition files
 STORED_RATE = 100  # samples per second in the prepared windows
-UNIT = 0.1  # microvolt per step of the prepared windows, which are whole numbers
+LIMIT = 65000  # microvolt, near the largest number that a 16-bit float holds
 WINDOW = 50  # seconds shown to the experts, they judged the central ten
 ELECTRODES = (
     *("Fp1", "F3", "C3", "P3", "F7", "T3", "T5", "O1", "Fz", "Cz"),
@@ -76,7 +76,12 @@ def prepare(signals, offsets):
 
     The whole recording is resampled before cutting, so that a window has no edges of its own. The
     filter of the resampling removes everything above 50 Hz and with it the mains noise.
+
+    Each channel is centred on its median in the window and stored as 16-bit floats in microvolt.
+    Single electrodes can swing by many millivolt while the difference of two stays small, so the
+    range has to be wide. Convert to 32-bit floats before computing with them.
     """
     slower = resample_poly(fill_gaps(signals), 1, RATE // STORED_RATE, axis=-1, padtype="line")
     windows = np.stack([window_of(slower, offset, STORED_RATE) for offset in offsets])
-    return np.clip(np.rint(windows / UNIT), -32767, 32767).astype(np.int16)
+    windows -= np.median(windows, axis=-1, keepdims=True)
+    return np.clip(windows, -LIMIT, LIMIT).astype(np.float16)

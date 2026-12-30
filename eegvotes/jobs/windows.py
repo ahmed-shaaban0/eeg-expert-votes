@@ -1,7 +1,7 @@
 """Cut every labelled window once and store all of them in one array for the later jobs.
 
 The output stays on Kaggle as private files: signals.npy (windows x 20 channels x 5,000 samples,
-whole numbers of 0.1 microvolt) and windows.csv (votes, patient and patient group in the same
+16-bit floats in microvolt) and windows.csv (votes, patient and patient group in the same
 order). Only windows_check.csv, with counts over groups, goes into the repository.
 """
 
@@ -14,7 +14,7 @@ import pandas as pd
 
 from eegvotes.jobs import DATA
 from eegvotes.labels import one_window_per_vote, read_labels
-from eegvotes.signals import CHANNELS, STORED_RATE, WINDOW, prepare
+from eegvotes.signals import CHANNELS, LIMIT, STORED_RATE, WINDOW, prepare
 from eegvotes.splits import patient_fold
 
 GROUPS = 6  # groups 0 to 4 for cross-validation, group 5 for the final test
@@ -46,13 +46,13 @@ def main(data=DATA, out=Path()):
     offsets = windows.groupby("eeg_id", sort=False).eeg_label_offset_seconds
     recordings = [(data, eeg_id, part.tolist()) for eeg_id, part in offsets]
     shape = (len(windows), len(CHANNELS), WINDOW * STORED_RATE)
-    stored = np.lib.format.open_memmap(out / "signals.npy", "w+", np.int16, shape)
+    stored = np.lib.format.open_memmap(out / "signals.npy", "w+", np.float16, shape)
     limited = np.zeros(len(windows), bool)
     digest, row = hashlib.sha256(), 0
     with ProcessPoolExecutor() as pool:
         for part in pool.map(cut, recordings, chunksize=20):
             stored[row : row + len(part)] = part
-            limited[row : row + len(part)] = (np.abs(part) == 32767).any(axis=(1, 2))
+            limited[row : row + len(part)] = (np.abs(part) >= LIMIT).any(axis=(1, 2))
             digest.update(part.tobytes())
             row += len(part)
     assert row == len(windows), "every row of the table needs its window"
