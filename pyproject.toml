@@ -7,7 +7,7 @@ name = "eeg-expert-votes"
 version = "0.1.0"
 description = "What an expert vote is worth in critical care EEG"
 requires-python = ">=3.11"
-dependencies = ["numpy", "pandas", "scipy"]
+dependencies = ["numpy", "pandas", "pyarrow", "scipy"]
 
 [project.optional-dependencies]
 dev = ["kaggle", "pytest", "requests", "ruff"]

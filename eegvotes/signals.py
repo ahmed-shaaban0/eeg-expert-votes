@@ -1,13 +1,17 @@
 """Montage and simple measures of the recorded signals."""
 
 import numpy as np
+from scipy.signal import resample_poly
 
 RATE = 200  # samples per second in the competition files
+STORED_RATE = 100  # samples per second in the prepared windows
+UNIT = 0.1  # microvolt per step of the prepared windows, which are whole numbers
 WINDOW = 50  # seconds shown to the experts, they judged the central ten
 ELECTRODES = (
     *("Fp1", "F3", "C3", "P3", "F7", "T3", "T5", "O1", "Fz", "Cz"),
     *("Pz", "Fp2", "F4", "C4", "P4", "F8", "T4", "T6", "O2"),
 )
+CHANNELS = (*ELECTRODES, "EKG")
 CHAINS = (
     ("Fp1", "F7", "T3", "T5", "O1"),
     ("Fp2", "F8", "T4", "T6", "O2"),
@@ -52,3 +56,27 @@ def quality(window, rate=RATE):
         "noisy_channels": int((mains > 0.5 * np.maximum(total, 1e-12)).sum()),
         "spread": float(np.median(spread)),
     }
+
+
+def fill_gaps(signals):
+    """Straight lines over missing samples, zero for a channel without any value."""
+    filled = np.array(signals, dtype=np.float64, order="C")
+    time = np.arange(filled.shape[-1])
+    for channel in filled.reshape(-1, filled.shape[-1]):
+        missing = np.isnan(channel)
+        if missing.all():
+            channel[:] = 0
+        elif missing.any():
+            channel[missing] = np.interp(time[missing], time[~missing], channel[~missing])
+    return filled
+
+
+def prepare(signals, offsets):
+    """The windows at the given offsets (windows x channels x time) at the lower rate.
+
+    The whole recording is resampled before cutting, so that a window has no edges of its own. The
+    filter of the resampling removes everything above 50 Hz and with it the mains noise.
+    """
+    slower = resample_poly(fill_gaps(signals), 1, RATE // STORED_RATE, axis=-1, padtype="line")
+    windows = np.stack([window_of(slower, offset, STORED_RATE) for offset in offsets])
+    return np.clip(np.rint(windows / UNIT), -32767, 32767).astype(np.int16)
