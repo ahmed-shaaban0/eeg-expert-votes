@@ -13,7 +13,7 @@ dependencies = ["numpy", "pandas", "scipy"]
 dev = ["kaggle", "pytest", "requests", "ruff"]
 
 [tool.setuptools]
-packages = ["eegvotes"]
+packages = ["eegvotes", "eegvotes.jobs"]
 
 [tool.ruff]
 line-length = 100
