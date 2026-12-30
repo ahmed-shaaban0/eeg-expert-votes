@@ -1,0 +1,10 @@
+data/
+out/
+*.parquet
+*.npy
+*.npz
+*.edf
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
