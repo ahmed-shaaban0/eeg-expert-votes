@@ -57,7 +57,7 @@ Written on 30 December 2026, after the first look and before any network was tra
 
 ## Milestones
 
-- [ ] **0. Setup.** Plan, references, vote tools with tests, job tool, first look.
+- [x] **0. Setup.** Plan, references, vote tools with tests, job tool, first look.
 - [ ] **1. The votes.** Methods 1 in full, with intervals: noise floor, few against many, panels. No network needed.
 - [ ] **2. Signals and simple baselines.** Windows prepared on Kaggle, checks of the signals (gaps, flat channels, mains noise, wrong units), band power baselines, evaluation code with intervals.
 - [ ] **3. First networks.** Both networks, tests for leaks (shuffled labels, patients in both sets), first cross-validation, list of the worst errors.

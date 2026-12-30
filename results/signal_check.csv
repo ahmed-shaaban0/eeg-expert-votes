@@ -1,0 +1,4 @@
+group,windows,with_gaps,more_than_half_missing,with_a_flat_channel,all_channels_flat,with_a_large_channel,with_a_noisy_channel,median_spread_microvolt,median_seconds
+all,20183,0.0309,0.0,0.0001,0.0001,0.3202,0.3208,39.8283,64.0
+few votes,13833,0.0274,0.0,0.0001,0.0001,0.3336,0.3033,41.4022,62.0
+many votes,6350,0.0384,0.0002,0.0002,0.0002,0.291,0.3589,37.0097,66.0
