@@ -81,5 +81,7 @@ Order of work, changed on 30 December 2026: 0, 2, 3, 1, 4, 5, 6, 7, 10, 8, 9, 11
 - A wrong hypothesis is reported as wrong. A change of this plan is written here with its date and its reason.
 - Only references from [references.bib](references.bib), which were checked against their source.
 - Every figure is looked at before it is committed. Plain English, no advertising words.
-- [log.md](log.md) gets a short dated entry for every session: what was done, what came out, what was wrong and how it was corrected.
-- Simple code, short docstrings, tests for everything that computes a result.
+- Jobs on Kaggle are private scripts named `eeg-votes-*`. The prepared windows are the output of `eeg-votes-windows`, networks save their predictions as private output, and only tables over groups of segments come back into this repository.
+- Every job is tried in a tiny version first and saves partial results. A job that still runs at the end of a day is named in the log together with the next step, and the next day starts with collecting it.
+- [log.md](log.md) gets a short dated entry for every day of work: what was done, what came out, what was wrong and how it was corrected.
+- Simple code, short docstrings, tests for everything that computes a result. `ruff check`, `ruff format` and the tests pass before every commit.
