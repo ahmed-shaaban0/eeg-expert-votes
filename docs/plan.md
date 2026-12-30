@@ -57,8 +57,10 @@ Written on 30 December 2026, after the first look and before any network was tra
 
 ## Milestones
 
+Order of work, changed on 30 December 2026: 0, 2, 3, 1, 4, 5, 6, 7, 10, 8, 9, 11. The signals and the first networks come before the full study of the votes, because the GPU hours of a week end on Friday night and a job waits in the queue before it starts (the first one waited 39 minutes). Nothing in the first networks depends on milestone 1.
+
 - [x] **0. Setup.** Plan, references, vote tools with tests, job tool, first look.
-- [ ] **1. The votes.** Methods 1 in full, with intervals: noise floor, few against many, panels. No network needed.
+- [ ] **1. The votes.** Methods 1 in full, with intervals: noise floor, few against many, panels. Then simulations with known truth for H1, H2 and H3 (two groups of segments shaped like the first look, a simple model, at least twenty seeds). What they predict is written here with the date, before the experiments of milestones 5 to 7 start. No network needed.
 - [ ] **2. Signals and simple baselines.** Windows prepared on Kaggle, checks of the signals (gaps, flat channels, mains noise, wrong units), band power baselines, evaluation code with intervals.
 - [ ] **3. First networks.** Both networks, tests for leaks (shuffled labels, patients in both sets), first cross-validation, list of the worst errors.
 - [ ] **4. A strong recipe.** Improve the strong network step by step on groups 0 to 4, write down what helped and what did not, then freeze it.
@@ -75,5 +77,9 @@ Written on 30 December 2026, after the first look and before any network was tra
 - Every number in the text comes from a file in `results/` that code in this repository wrote. A file says which commit, seed and fold it belongs to.
 - Kaggle gives 30 hours of GPU time a week (new hours on Saturday, 00:00 UTC). Used hours are written into `docs/gpu_hours.csv`. A new experiment is first run in a tiny version.
 - Settings are chosen on groups 0 to 4 only, and baselines get the same care as our own methods.
+- Before a result is written down, some stored rows are repeated in a fresh process and the usual mistakes are looked for: patients on both sides, overlapping windows counted as new evidence, settings chosen on test patients, state shared between runs.
+- A wrong hypothesis is reported as wrong. A change of this plan is written here with its date and its reason.
+- Only references from [references.bib](references.bib), which were checked against their source.
+- Every figure is looked at before it is committed. Plain English, no advertising words.
 - [log.md](log.md) gets a short dated entry for every session: what was done, what came out, what was wrong and how it was corrected.
 - Simple code, short docstrings, tests for everything that computes a result.
