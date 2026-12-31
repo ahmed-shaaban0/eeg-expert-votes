@@ -98,6 +98,19 @@ def linear_grid():
                 "clip": clip,
             }
         )
+    # the clip of 1 was then the best one, so two still smaller ones followed
+    for name, penalty, clip in itertools.product(
+        ("summary", "both"), (1e-2, 3e-2, 1e-1, 3e-1), (0.5, 0.75)
+    ):
+        grid.append(
+            {
+                "model": "linear",
+                "features": name,
+                "penalty": penalty,
+                "training": "many only",
+                "clip": clip,
+            }
+        )
     return grid
 
 

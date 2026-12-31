@@ -114,4 +114,4 @@ def test_the_search_leaves_group_5_out_and_predicts_every_scored_recording(tmp_p
 def test_the_further_settings_come_after_the_first_grid():
     grid = job.linear_grid()
     assert {s.get("clip") for s in grid[: job.MAIN]} == {None, 3, 5, 10}
-    assert {s["clip"] for s in grid[job.MAIN :]} == {1, 2}
+    assert {s["clip"] for s in grid[job.MAIN :]} == {0.5, 0.75, 1, 2}
