@@ -1,6 +1,7 @@
 """Search the settings of the simple baselines on patient groups 0 to 4.
 
     --part linear                        class shares and the whole grid of the linear model
+    --part linear --reverse              the same from the end, if one job cannot finish in time
     --part trees --shard 1 --shards 4    random settings of the boosted trees until time runs out
     --part trees --config 7 --seed 1     one setting again with another seed
 
@@ -182,6 +183,7 @@ def main(arguments=None, path=None, out=Path()):
     parser.add_argument("--config", type=int)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--hours", type=float, default=1.5)
+    parser.add_argument("--reverse", action="store_true", help="start at the end of the list")
     parser.add_argument("--tiny", action="store_true", help="few windows, settings and trees")
     options = parser.parse_args(arguments)
     table, sets = load(path or signals_file(), limit=1500 if options.tiny else 0)
@@ -195,6 +197,8 @@ def main(arguments=None, path=None, out=Path()):
         settings = [settings[options.config]]
     else:
         settings = settings[options.shard :: options.shards]
+    if options.reverse:
+        settings = settings[::-1]
     if options.tiny:
         settings = settings[:4]
     with workers() as pool:
