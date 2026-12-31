@@ -33,7 +33,8 @@ from kagglesdk.kernels.types.kernels_api_service import (
 COMPETITION = "hms-harmful-brain-activity-classification"
 REPOSITORY = "https://github.com/ahmed-shaaban0/eeg-expert-votes"
 PREFIX = "eeg-votes-"
-STUB = """import subprocess, sys
+STUB = """import os, subprocess, sys
+os.environ["EEGVOTES_COMMIT"] = "{commit}"
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--no-deps",
                 "git+{repository}@{commit}"], check=True)
 print("commit {commit}", flush=True)

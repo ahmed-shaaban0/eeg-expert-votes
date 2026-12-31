@@ -10,7 +10,8 @@ requires-python = ">=3.11"
 dependencies = ["numpy", "pandas", "pyarrow", "scipy"]
 
 [project.optional-dependencies]
-dev = ["kaggle", "pytest", "requests", "ruff"]
+baselines = ["lightgbm", "threadpoolctl"]
+dev = ["kaggle", "lightgbm", "pytest", "requests", "ruff", "threadpoolctl"]
 
 [tool.setuptools]
 packages = ["eegvotes", "eegvotes.jobs"]
