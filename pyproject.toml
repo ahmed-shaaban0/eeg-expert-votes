@@ -11,7 +11,8 @@ dependencies = ["numpy", "pandas", "pyarrow", "scipy"]
 
 [project.optional-dependencies]
 baselines = ["lightgbm", "threadpoolctl"]
-dev = ["kaggle", "lightgbm", "pytest", "requests", "ruff", "threadpoolctl"]
+networks = ["timm", "torch"]
+dev = ["kaggle", "lightgbm", "pytest", "requests", "ruff", "threadpoolctl", "timm", "torch"]
 
 [tool.setuptools]
 packages = ["eegvotes", "eegvotes.jobs"]
