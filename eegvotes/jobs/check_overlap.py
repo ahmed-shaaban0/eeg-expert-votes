@@ -3,15 +3,13 @@
 Patient numbers decide the folds, so a piece that was exported twice under two numbers would be on
 both sides. Every time sample (20 values at once) gets a hash, and about one sample in `KEEP` is
 kept, chosen by the hash itself. Two recordings with a common piece keep the same samples of it,
-wherever it starts. Pairs within one patient show how often recordings overlap at all.
+wherever it starts. Recordings that share samples within one patient show that the test works.
 
 Reads the competition files of groups 0 to 4 and writes overlap.csv with counts only.
 """
 
-from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from functools import partial
-from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -23,7 +21,7 @@ from eegvotes.signals import CHANNELS
 from eegvotes.splits import patient_fold
 
 KEEP = 200  # one sample per second on average
-LEAST = 3  # common samples that make a pair, a single one could be chance
+LEAST = 3  # common samples that count as a common piece, a single one could be chance
 
 
 def kept_samples(signals, keep=KEEP):
@@ -33,44 +31,30 @@ def kept_samples(signals, keep=KEEP):
     recordings that have nothing in common.
     """
     values = np.ascontiguousarray(signals, np.float32)
-    usual = np.isfinite(values).all(1)
-    ordered = np.sort(values, 1)
-    usual &= (np.diff(ordered, axis=1) != 0).sum(1) >= values.shape[1] // 2
-    bits = values[usual].view(np.uint32).astype(np.uint64)
-    found = np.zeros(len(bits), np.uint64)
-    for column in bits.T:
+    found = np.zeros(len(values), np.uint64)
+    for column in values.view(np.uint32).T:
         found = (found ^ column) * np.uint64(0x9E3779B97F4A7C15)
         found ^= found >> np.uint64(29)
-    return np.unique(found[found % np.uint64(keep) == 0])
+    chosen = found % np.uint64(keep) == 0
+    values, found = np.sort(values[chosen], 1), found[chosen]  # gaps are sorted to the end
+    different = (np.diff(values, axis=1) != 0).sum(1) >= values.shape[1] // 2
+    return np.unique(found[np.isfinite(values).all(1) & different])
 
 
-def common(samples):
-    """Number of common samples for every pair of recordings that has any."""
-    names = np.repeat(np.arange(len(samples)), [len(s) for s in samples])
-    hashes = np.concatenate(samples)
-    order = np.argsort(hashes, kind="stable")
-    hashes, names = hashes[order], names[order]
-    borders = np.flatnonzero(np.diff(hashes)) + 1
-    sizes = np.diff(np.r_[0, borders, len(hashes)])
-    pairs = Counter()
-    for start, size in zip(np.r_[0, borders][sizes > 1], sizes[sizes > 1], strict=True):
-        pairs.update(combinations(sorted(names[start : start + size].tolist()), 2))
-    return pairs
-
-
-def summary(pairs, patients, groups, least=LEAST):
-    """Counts of overlapping pairs within a patient, between patients, and between folds."""
-    found = [pair for pair, count in pairs.items() if count >= least]
-    same = [patients[a] == patients[b] for a, b in found]
-    folds = [groups[a] != groups[b] for a, b in found]
-    return pd.DataFrame(
-        {
-            "recordings": [len(patients)],
-            "pairs_within_a_patient": [sum(same)],
-            "pairs_between_patients": [len(same) - sum(same)],
-            "pairs_between_folds": [sum(folds)],
-        }
+def summary(samples, patients, folds, least=LEAST):
+    """Number of recordings that share samples with another recording, patient or fold."""
+    table = pd.DataFrame(
+        {"recording": np.repeat(np.arange(len(samples)), [len(s) for s in samples])}
     )
+    table["patient"] = np.asarray(patients)[table.recording]
+    table["fold"] = np.asarray(folds)[table.recording]
+    groups = table.groupby(np.concatenate(samples))
+    result = {"recordings": len(samples)}
+    for name in ("recording", "patient", "fold"):
+        shared = groups[name].transform("nunique") > 1
+        count = np.bincount(table.recording[shared], minlength=len(samples))
+        result[f"sharing_with_another_{name}"] = int((count >= least).sum())
+    return pd.DataFrame([result])
 
 
 def read(folder, eeg_id):
@@ -84,7 +68,7 @@ def main(data=DATA, out=Path()):
     table = table[table.group < GROUPS - 1]
     with ProcessPoolExecutor() as pool:
         samples = list(pool.map(partial(read, data / "train_eegs"), table.eeg_id, chunksize=50))
-    result = summary(common(samples), table.patient_id.tolist(), table.group.tolist())
+    result = summary(samples, table.patient_id.tolist(), table.group.tolist())
     result["samples_per_recording"] = np.mean([len(s) for s in samples])
     result["recordings_without_a_sample"] = sum(len(s) == 0 for s in samples)
     result.round(1).to_csv(out / "overlap.csv", index=False, lineterminator="\n")
