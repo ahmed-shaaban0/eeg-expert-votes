@@ -1,0 +1,93 @@
+model,selection,metric,value,low,high,seeds,commit,fold
+class shares,best,kl,0.8567,0.8204,0.8943,0,772652f e1265ca,0-4
+class shares,best,"kl, mean over patients",0.818,0.7999,0.8364,0,772652f e1265ca,0-4
+class shares,best,cross-entropy,1.4969,1.4559,1.5371,0,772652f e1265ca,0-4
+class shares,best,auc seizure,0.4192,0.3445,0.5016,0,772652f e1265ca,0-4
+class shares,best,auc lpd,0.4475,0.3769,0.5301,0,772652f e1265ca,0-4
+class shares,best,auc gpd,0.4566,0.3796,0.5353,0,772652f e1265ca,0-4
+class shares,best,auc lrda,0.4526,0.3566,0.5644,0,772652f e1265ca,0-4
+class shares,best,auc grda,0.4616,0.3867,0.5382,0,772652f e1265ca,0-4
+class shares,best,auc other,0.4709,0.4254,0.5192,0,772652f e1265ca,0-4
+class shares,best,calibration error seizure,0.0007,0.0002,0.0122,0,772652f e1265ca,0-4
+class shares,best,calibration error lpd,0.0071,0.0007,0.0441,0,772652f e1265ca,0-4
+class shares,best,calibration error gpd,0.0016,0.0003,0.0256,0,772652f e1265ca,0-4
+class shares,best,calibration error lrda,0.0064,0.0004,0.0235,0,772652f e1265ca,0-4
+class shares,best,calibration error grda,0.0017,0.0003,0.0168,0,772652f e1265ca,0-4
+class shares,best,calibration error other,0.011,0.0008,0.0438,0,772652f e1265ca,0-4
+class shares,nested,kl,0.8567,0.8204,0.8943,0,772652f e1265ca,0-4
+class shares,nested,"kl, mean over patients",0.818,0.7999,0.8364,0,772652f e1265ca,0-4
+class shares,nested,cross-entropy,1.4969,1.4559,1.5371,0,772652f e1265ca,0-4
+class shares,nested,auc seizure,0.4192,0.3445,0.5016,0,772652f e1265ca,0-4
+class shares,nested,auc lpd,0.4475,0.3769,0.5301,0,772652f e1265ca,0-4
+class shares,nested,auc gpd,0.4566,0.3796,0.5353,0,772652f e1265ca,0-4
+class shares,nested,auc lrda,0.4526,0.3566,0.5644,0,772652f e1265ca,0-4
+class shares,nested,auc grda,0.4616,0.3867,0.5382,0,772652f e1265ca,0-4
+class shares,nested,auc other,0.4709,0.4254,0.5192,0,772652f e1265ca,0-4
+class shares,nested,calibration error seizure,0.0007,0.0002,0.0122,0,772652f e1265ca,0-4
+class shares,nested,calibration error lpd,0.0071,0.0007,0.0441,0,772652f e1265ca,0-4
+class shares,nested,calibration error gpd,0.0016,0.0003,0.0256,0,772652f e1265ca,0-4
+class shares,nested,calibration error lrda,0.0064,0.0004,0.0235,0,772652f e1265ca,0-4
+class shares,nested,calibration error grda,0.0017,0.0003,0.0168,0,772652f e1265ca,0-4
+class shares,nested,calibration error other,0.011,0.0008,0.0438,0,772652f e1265ca,0-4
+linear,best,kl,0.5194,0.4954,0.5457,0,772652f e1265ca,0-4
+linear,best,"kl, mean over patients",0.5093,0.4922,0.5256,0,772652f e1265ca,0-4
+linear,best,cross-entropy,1.1596,1.1167,1.1996,0,772652f e1265ca,0-4
+linear,best,auc seizure,0.8865,0.8409,0.928,0,772652f e1265ca,0-4
+linear,best,auc lpd,0.8318,0.7938,0.868,0,772652f e1265ca,0-4
+linear,best,auc gpd,0.8946,0.8668,0.9187,0,772652f e1265ca,0-4
+linear,best,auc lrda,0.8575,0.8214,0.8897,0,772652f e1265ca,0-4
+linear,best,auc grda,0.9175,0.8969,0.9354,0,772652f e1265ca,0-4
+linear,best,auc other,0.809,0.7829,0.8343,0,772652f e1265ca,0-4
+linear,best,calibration error seizure,0.0066,0.0042,0.0137,0,772652f e1265ca,0-4
+linear,best,calibration error lpd,0.0112,0.0072,0.0355,0,772652f e1265ca,0-4
+linear,best,calibration error gpd,0.0069,0.0063,0.0194,0,772652f e1265ca,0-4
+linear,best,calibration error lrda,0.013,0.0083,0.0216,0,772652f e1265ca,0-4
+linear,best,calibration error grda,0.0092,0.005,0.0153,0,772652f e1265ca,0-4
+linear,best,calibration error other,0.0176,0.012,0.0398,0,772652f e1265ca,0-4
+linear,nested,kl,0.5215,0.4957,0.549,0,772652f e1265ca,0-4
+linear,nested,"kl, mean over patients",0.5067,0.4895,0.5238,0,772652f e1265ca,0-4
+linear,nested,cross-entropy,1.1618,1.1163,1.2039,0,772652f e1265ca,0-4
+linear,nested,auc seizure,0.8833,0.8352,0.9256,0,772652f e1265ca,0-4
+linear,nested,auc lpd,0.8271,0.787,0.8655,0,772652f e1265ca,0-4
+linear,nested,auc gpd,0.8954,0.8674,0.9196,0,772652f e1265ca,0-4
+linear,nested,auc lrda,0.856,0.8187,0.8892,0,772652f e1265ca,0-4
+linear,nested,auc grda,0.9192,0.8986,0.9369,0,772652f e1265ca,0-4
+linear,nested,auc other,0.8086,0.7821,0.8337,0,772652f e1265ca,0-4
+linear,nested,calibration error seizure,0.0051,0.0041,0.0132,0,772652f e1265ca,0-4
+linear,nested,calibration error lpd,0.0124,0.0087,0.0358,0,772652f e1265ca,0-4
+linear,nested,calibration error gpd,0.0083,0.0058,0.0218,0,772652f e1265ca,0-4
+linear,nested,calibration error lrda,0.011,0.0067,0.0181,0,772652f e1265ca,0-4
+linear,nested,calibration error grda,0.0076,0.0041,0.0136,0,772652f e1265ca,0-4
+linear,nested,calibration error other,0.0172,0.0108,0.0394,0,772652f e1265ca,0-4
+trees,best,kl,0.4591,0.431,0.4883,0 1 2,772652f e1265ca,0-4
+trees,best,"kl, mean over patients",0.4382,0.4209,0.4555,0 1 2,772652f e1265ca,0-4
+trees,best,cross-entropy,1.0994,1.053,1.1438,0 1 2,772652f e1265ca,0-4
+trees,best,auc seizure,0.9312,0.9039,0.9542,0 1 2,772652f e1265ca,0-4
+trees,best,auc lpd,0.8639,0.8292,0.8965,0 1 2,772652f e1265ca,0-4
+trees,best,auc gpd,0.9123,0.8857,0.9348,0 1 2,772652f e1265ca,0-4
+trees,best,auc lrda,0.8866,0.8577,0.9125,0 1 2,772652f e1265ca,0-4
+trees,best,auc grda,0.927,0.9085,0.9429,0 1 2,772652f e1265ca,0-4
+trees,best,auc other,0.8444,0.8214,0.8658,0 1 2,772652f e1265ca,0-4
+trees,best,calibration error seizure,0.0029,0.0027,0.0114,0 1 2,772652f e1265ca,0-4
+trees,best,calibration error lpd,0.0256,0.0131,0.0481,0 1 2,772652f e1265ca,0-4
+trees,best,calibration error gpd,0.0159,0.0093,0.0278,0 1 2,772652f e1265ca,0-4
+trees,best,calibration error lrda,0.0074,0.0043,0.0187,0 1 2,772652f e1265ca,0-4
+trees,best,calibration error grda,0.0065,0.0037,0.0124,0 1 2,772652f e1265ca,0-4
+trees,best,calibration error other,0.0481,0.032,0.0667,0 1 2,772652f e1265ca,0-4
+trees,nested,kl,0.4598,0.4316,0.4895,0,772652f e1265ca,0-4
+trees,nested,"kl, mean over patients",0.4396,0.422,0.4571,0,772652f e1265ca,0-4
+trees,nested,cross-entropy,1.1001,1.0529,1.1451,0,772652f e1265ca,0-4
+trees,nested,auc seizure,0.9321,0.9061,0.9545,0,772652f e1265ca,0-4
+trees,nested,auc lpd,0.8623,0.8266,0.8953,0,772652f e1265ca,0-4
+trees,nested,auc gpd,0.9127,0.8858,0.9353,0,772652f e1265ca,0-4
+trees,nested,auc lrda,0.888,0.8588,0.9146,0,772652f e1265ca,0-4
+trees,nested,auc grda,0.9262,0.9071,0.9422,0,772652f e1265ca,0-4
+trees,nested,auc other,0.8445,0.8212,0.8661,0,772652f e1265ca,0-4
+trees,nested,calibration error seizure,0.0033,0.0027,0.0114,0,772652f e1265ca,0-4
+trees,nested,calibration error lpd,0.0265,0.0132,0.0482,0,772652f e1265ca,0-4
+trees,nested,calibration error gpd,0.0151,0.009,0.0274,0,772652f e1265ca,0-4
+trees,nested,calibration error lrda,0.0078,0.0046,0.019,0,772652f e1265ca,0-4
+trees,nested,calibration error grda,0.0067,0.0035,0.0129,0,772652f e1265ca,0-4
+trees,nested,calibration error other,0.0485,0.0324,0.0674,0,772652f e1265ca,0-4
+linear minus class shares,nested,kl,-0.3352,-0.3728,-0.3012,0,772652f e1265ca,0-4
+trees minus linear,nested,kl,-0.0617,-0.0752,-0.0483,0,772652f e1265ca,0-4

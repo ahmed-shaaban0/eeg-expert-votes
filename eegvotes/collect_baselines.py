@@ -1,6 +1,6 @@
 """Choose the settings of the baselines and write the result tables.
 
-    python -m eegvotes.collect_baselines out/linear out/trees0 out/seed1 --commit abc1234
+    python -m eegvotes.collect_baselines out/linear out/trees0 out/seed1 --commit "abc1234 def5678"
 
 The folders hold the private output of the search jobs, with predictions for single recordings. Only
 numbers over all recordings or whole folds are written. Settings are chosen by the cross-entropy
@@ -114,7 +114,7 @@ def collect(folders, commit, out=Path("results"), samples=evaluate.SAMPLES):
         ("baselines_folds", pd.DataFrame(folds)),
         ("baselines_search", pd.concat(search)),
     ):
-        table = table.assign(commit=commit[:7])
+        table = table.assign(commit=commit)
         if "fold" not in table:
             table["fold"] = "0-4"
         table.round(4).to_csv(out / f"{name}.csv", index=False, lineterminator="\n")
@@ -124,7 +124,7 @@ def collect(folders, commit, out=Path("results"), samples=evaluate.SAMPLES):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("folders", nargs="+")
-    parser.add_argument("--commit", required=True, help="commit that the jobs ran")
+    parser.add_argument("--commit", required=True, help="commits the jobs ran")
     options = parser.parse_args()
     print(collect(options.folders, options.commit).to_string(index=False))
 

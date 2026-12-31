@@ -13,7 +13,9 @@ The questions, hypotheses and milestones are in the [research plan](docs/plan.md
 
 ## Status
 
-Started on 30 December 2026. So far there are vote tools with tests and a [first look at the label table](results/first_look.csv). No network has been trained yet.
+Started on 30 December 2026. So far there are vote tools, a [first look at the label table](results/first_look.csv), the evaluation code and [simple baselines on band powers](results/baselines.csv). No network has been trained yet.
+
+On recordings with at least ten votes, held-out patients, the class shares alone score a KL divergence of 0.86, a linear model on band powers 0.52 and boosted trees 0.46. These are cross-validation scores on the public data and cannot be compared directly with the published score on the hidden test.
 
 What the first look showed:
 
@@ -33,7 +35,21 @@ kaggle competitions download hms-harmful-brain-activity-classification -f train.
 python -m eegvotes.first_look data/train.csv
 ```
 
-Longer jobs run as private scripts on Kaggle, next to the data: see `tools/kaggle_job.py`.
+Longer jobs run as private scripts on Kaggle, next to the data: see `tools/kaggle_job.py`. The baselines, for example, after the job `windows`:
+
+```bash
+export KAGGLE_USERNAME=your-name
+python tools/kaggle_job.py start baselines-linear --module eegvotes.jobs.baselines \
+    --inputs windows --arguments="--part linear"
+python tools/kaggle_job.py start baselines-trees --module eegvotes.jobs.baselines \
+    --inputs windows --arguments="--part trees"
+# when both jobs are complete
+python tools/kaggle_job.py fetch baselines-linear out/linear
+python tools/kaggle_job.py fetch baselines-trees out/trees
+python -m eegvotes.collect_baselines out/linear out/trees --commit "$(git rev-parse --short HEAD)"
+```
+
+The stored results came from more jobs: the trees in four parts (`--shard 0 --shards 4`) and the best setting of the trees with seeds 1 and 2.
 
 ## Licence
 

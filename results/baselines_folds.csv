@@ -1,0 +1,31 @@
+model,selection,fold,recordings,patients,kl,seeds,commit
+class shares,best,0,626,141,0.8556,0,772652f e1265ca
+class shares,best,1,1176,190,0.8792,0,772652f e1265ca
+class shares,best,2,967,155,0.8153,0,772652f e1265ca
+class shares,best,3,1087,191,0.8841,0,772652f e1265ca
+class shares,best,4,1100,205,0.8426,0,772652f e1265ca
+class shares,nested,0,626,141,0.8556,0,772652f e1265ca
+class shares,nested,1,1176,190,0.8792,0,772652f e1265ca
+class shares,nested,2,967,155,0.8153,0,772652f e1265ca
+class shares,nested,3,1087,191,0.8841,0,772652f e1265ca
+class shares,nested,4,1100,205,0.8426,0,772652f e1265ca
+linear,best,0,626,141,0.5304,0,772652f e1265ca
+linear,best,1,1176,190,0.5296,0,772652f e1265ca
+linear,best,2,967,155,0.5098,0,772652f e1265ca
+linear,best,3,1087,191,0.4862,0,772652f e1265ca
+linear,best,4,1100,205,0.5433,0,772652f e1265ca
+linear,nested,0,626,141,0.5304,0,772652f e1265ca
+linear,nested,1,1176,190,0.5367,0,772652f e1265ca
+linear,nested,2,967,155,0.5098,0,772652f e1265ca
+linear,nested,3,1087,191,0.4884,0,772652f e1265ca
+linear,nested,4,1100,205,0.5433,0,772652f e1265ca
+trees,best,0,626,141,0.481,0 1 2,772652f e1265ca
+trees,best,1,1176,190,0.4727,0 1 2,772652f e1265ca
+trees,best,2,967,155,0.4627,0 1 2,772652f e1265ca
+trees,best,3,1087,191,0.4152,0 1 2,772652f e1265ca
+trees,best,4,1100,205,0.4726,0 1 2,772652f e1265ca
+trees,nested,0,626,141,0.4809,0,772652f e1265ca
+trees,nested,1,1176,190,0.4733,0,772652f e1265ca
+trees,nested,2,967,155,0.4637,0,772652f e1265ca
+trees,nested,3,1087,191,0.4167,0,772652f e1265ca
+trees,nested,4,1100,205,0.4727,0,772652f e1265ca

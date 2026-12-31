@@ -1,0 +1,321 @@
+model,config,rounds,cross_entropy,settings,chosen,commit,fold
+class shares,1,0,1.4969,"{""model"": ""class shares"", ""training"": ""many only""}",True,772652f e1265ca,0-4
+class shares,2,0,1.5287,"{""model"": ""class shares"", ""training"": ""all, weighted by votes""}",False,772652f e1265ca,0-4
+class shares,0,0,1.5833,"{""model"": ""class shares"", ""training"": ""all""}",False,772652f e1265ca,0-4
+linear,245,0,1.1596,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 1}",True,772652f e1265ca,0-4
+linear,241,0,1.1599,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,246,0,1.1631,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,262,0,1.1651,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,264,0,1.1681,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,204,0,1.1693,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,222,0,1.1696,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,226,0,1.1701,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,242,0,1.171,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,221,0,1.1721,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,205,0,1.1729,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,114,0,1.1733,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,225,0,1.1743,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,250,0,1.1746,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,123,0,1.1748,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,261,0,1.175,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,206,0,1.1766,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,115,0,1.1766,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,237,0,1.1783,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,124,0,1.1784,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,105,0,1.1787,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,213,0,1.1787,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,195,0,1.1788,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,252,0,1.1789,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,249,0,1.1792,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,214,0,1.1817,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,260,0,1.182,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,254,0,1.1823,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,116,0,1.1823,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,106,0,1.1826,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,196,0,1.1828,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,125,0,1.1837,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,230,0,1.1839,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,215,0,1.1842,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,259,0,1.1854,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,263,0,1.1871,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,96,0,1.1874,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,197,0,1.1875,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,132,0,1.1878,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,107,0,1.1887,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,251,0,1.1892,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,133,0,1.1919,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,266,0,1.1922,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,97,0,1.1924,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,229,0,1.1925,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,238,0,1.194,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,134,0,1.1965,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,253,0,1.1981,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,207,0,1.1982,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,117,0,1.1987,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,87,0,1.1987,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,98,0,1.1987,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,126,0,1.2017,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,208,0,1.2018,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,108,0,1.2018,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,186,0,1.2024,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,118,0,1.2034,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,198,0,1.204,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,256,0,1.2041,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,209,0,1.2051,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,88,0,1.2055,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,127,0,1.2066,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,109,0,1.2072,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,187,0,1.2074,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,99,0,1.2075,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,78,0,1.2079,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,199,0,1.2083,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,119,0,1.2088,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,216,0,1.2088,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,128,0,1.2115,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,217,0,1.2118,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,89,0,1.2119,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,200,0,1.2125,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,110,0,1.2131,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,234,0,1.2132,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,188,0,1.2136,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,100,0,1.2138,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,218,0,1.214,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,90,0,1.2145,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,141,0,1.2149,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,79,0,1.216,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,135,0,1.2161,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,142,0,1.2181,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,101,0,1.2202,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,81,0,1.2204,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,136,0,1.2209,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,189,0,1.221,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,265,0,1.2211,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,143,0,1.2215,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,80,0,1.2221,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,91,0,1.2221,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,137,0,1.2251,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,190,0,1.227,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,82,0,1.2285,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,92,0,1.2288,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,233,0,1.229,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,255,0,1.2306,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,191,0,1.2318,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,83,0,1.2352,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,144,0,1.2435,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,177,0,1.2439,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,258,0,1.2463,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 0.75}",False,772652f e1265ca,0-4
+linear,145,0,1.2472,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,180,0,1.2485,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,146,0,1.2502,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,178,0,1.2503,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,69,0,1.256,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,243,0,1.2561,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,60,0,1.2572,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,181,0,1.2576,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,70,0,1.2581,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,71,0,1.2582,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,224,0,1.2585,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,179,0,1.2589,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,61,0,1.2598,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,62,0,1.2598,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,220,0,1.2614,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,244,0,1.2616,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,223,0,1.2617,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,120,0,1.2631,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,182,0,1.2631,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,219,0,1.2632,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,248,0,1.2654,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,111,0,1.2655,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,239,0,1.2656,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,201,0,1.2657,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,247,0,1.2666,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,228,0,1.2683,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,121,0,1.2686,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,210,0,1.2689,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,202,0,1.2694,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,112,0,1.2711,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,211,0,1.2717,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,129,0,1.2724,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,51,0,1.2725,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,203,0,1.2729,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,122,0,1.2734,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,212,0,1.274,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,227,0,1.2749,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,240,0,1.2751,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,102,0,1.2753,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,52,0,1.2757,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,53,0,1.276,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,113,0,1.2765,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,130,0,1.2775,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,171,0,1.2786,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,192,0,1.2791,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,103,0,1.2813,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,131,0,1.2815,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,257,0,1.2838,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""many only"", ""clip"": 0.5}",False,772652f e1265ca,0-4
+linear,193,0,1.2842,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,72,0,1.2852,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,93,0,1.286,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,63,0,1.2867,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,74,0,1.2869,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,73,0,1.2869,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,104,0,1.2872,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,65,0,1.2884,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,64,0,1.2886,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,194,0,1.2887,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,172,0,1.2895,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,235,0,1.2897,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,232,0,1.2925,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,94,0,1.2928,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,138,0,1.2946,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,168,0,1.2947,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,173,0,1.2959,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,84,0,1.2972,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,42,0,1.298,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,139,0,1.2984,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,95,0,1.2991,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,169,0,1.2998,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,54,0,1.3,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,236,0,1.3001,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 2}",False,772652f e1265ca,0-4
+linear,140,0,1.3015,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,43,0,1.302,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,56,0,1.3022,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,55,0,1.3023,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,44,0,1.303,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,183,0,1.3038,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,85,0,1.3046,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,231,0,1.3048,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 1}",False,772652f e1265ca,0-4
+linear,75,0,1.306,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,184,0,1.3112,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,86,0,1.3112,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,170,0,1.3114,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,76,0,1.3124,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,162,0,1.3137,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,185,0,1.3162,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,77,0,1.3194,"{""model"": ""linear"", ""features"": ""summary"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,45,0,1.3203,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,163,0,1.321,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,46,0,1.3233,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,47,0,1.3237,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,164,0,1.3288,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,33,0,1.3382,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,174,0,1.3402,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,34,0,1.3422,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,154,0,1.3428,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,153,0,1.3439,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,35,0,1.344,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,66,0,1.3442,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,68,0,1.3456,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,67,0,1.3456,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.3, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,36,0,1.3485,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,155,0,1.3514,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,175,0,1.3515,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,37,0,1.3525,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,38,0,1.3536,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,57,0,1.3555,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,176,0,1.3566,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,59,0,1.3572,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,58,0,1.3573,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.1, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,160,0,1.3584,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,159,0,1.3617,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,161,0,1.3725,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,27,0,1.3757,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,165,0,1.3784,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,28,0,1.3794,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,48,0,1.3796,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,29,0,1.3809,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,24,0,1.3818,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,50,0,1.382,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,49,0,1.382,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.03, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,25,0,1.3835,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,26,0,1.3859,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,166,0,1.3924,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,167,0,1.3977,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,18,0,1.403,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,19,0,1.403,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,20,0,1.4045,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,39,0,1.4079,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,151,0,1.4088,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,40,0,1.4113,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,41,0,1.4114,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.01, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,10,0,1.4171,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,11,0,1.4176,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,156,0,1.4211,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,16,0,1.4243,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,152,0,1.4247,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,9,0,1.426,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""all, weighted by votes"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,17,0,1.427,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,150,0,1.4296,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,15,0,1.4306,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,157,0,1.4329,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,158,0,1.4391,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,30,0,1.4428,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,31,0,1.4472,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,32,0,1.4475,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.003, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,7,0,1.4524,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,8,0,1.4542,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,147,0,1.4579,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,148,0,1.461,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,149,0,1.4669,"{""model"": ""linear"", ""features"": ""both"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,21,0,1.4754,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,6,0,1.4763,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""many only"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,22,0,1.4789,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,23,0,1.4793,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.001, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,13,0,1.5072,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,14,0,1.5073,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,12,0,1.5084,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0003, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+linear,5,0,1.5241,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 10}",False,772652f e1265ca,0-4
+linear,4,0,1.5248,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 5}",False,772652f e1265ca,0-4
+linear,3,0,1.5362,"{""model"": ""linear"", ""features"": ""channels"", ""penalty"": 0.0001, ""training"": ""all"", ""clip"": 3}",False,772652f e1265ca,0-4
+trees,37,950,1.1001,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.02, ""num_leaves"": 63, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.8, ""lambda_l2"": 10.0}",True,772652f e1265ca,0-4
+trees,11,600,1.103,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.02, ""num_leaves"": 15, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,49,800,1.1036,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.02, ""num_leaves"": 7, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,20,125,1.1149,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,31,925,1.1173,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""many only"", ""learning_rate"": 0.02, ""num_leaves"": 15, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,12,250,1.1189,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.02, ""num_leaves"": 63, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.1, ""bagging_fraction"": 1.0, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,41,350,1.1199,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""many only"", ""learning_rate"": 0.05, ""num_leaves"": 15, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,1,150,1.121,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.05, ""num_leaves"": 15, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.5, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,15,50,1.1247,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.1, ""num_leaves"": 63, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.1, ""bagging_fraction"": 1.0, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,16,175,1.1261,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""many only"", ""learning_rate"": 0.1, ""num_leaves"": 7, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,3,75,1.1314,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""many only"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,42,625,1.1356,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 15, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.8, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,55,550,1.1384,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 15, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,14,750,1.1394,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 7, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,19,100,1.1398,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""many only"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,29,625,1.1408,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 7, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,21,175,1.1434,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.05, ""num_leaves"": 15, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.5, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,10,50,1.1444,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""many only"", ""learning_rate"": 0.1, ""num_leaves"": 63, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,30,775,1.1444,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 7, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.8, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,43,475,1.1462,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 31, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,34,325,1.1481,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 31, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,4,400,1.15,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.05, ""num_leaves"": 7, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,8,50,1.1564,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.1, ""num_leaves"": 31, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,46,200,1.1571,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.1, ""num_leaves"": 7, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.5, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,38,50,1.1602,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.1, ""num_leaves"": 63, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,59,50,1.1602,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""many only"", ""learning_rate"": 0.1, ""num_leaves"": 63, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,35,50,1.1627,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.1, ""num_leaves"": 31, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,18,600,1.1803,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""many only"", ""learning_rate"": 0.05, ""num_leaves"": 7, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.25, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,26,1150,1.1808,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""many only"", ""learning_rate"": 0.02, ""num_leaves"": 7, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,22,600,1.1818,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""many only"", ""learning_rate"": 0.02, ""num_leaves"": 31, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,7,125,1.1869,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""many only"", ""learning_rate"": 0.1, ""num_leaves"": 15, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,24,450,1.2059,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.02, ""num_leaves"": 63, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,27,175,1.2072,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.05, ""num_leaves"": 31, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.5, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,5,375,1.2087,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.02, ""num_leaves"": 31, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,32,725,1.2094,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.02, ""num_leaves"": 7, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,9,150,1.2106,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.05, ""num_leaves"": 31, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,17,125,1.2126,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.1, ""num_leaves"": 31, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.1, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,6,1075,1.2126,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all"", ""learning_rate"": 0.02, ""num_leaves"": 7, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,47,275,1.2134,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.1, ""num_leaves"": 7, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.25, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,25,150,1.2146,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.8, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,50,125,1.2147,"{""model"": ""trees"", ""features"": ""summary"", ""training"": ""all"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,58,175,1.2151,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.05, ""num_leaves"": 15, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,0,150,1.2157,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.05, ""num_leaves"": 31, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,2,150,1.2173,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.25, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,63,100,1.2207,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,45,150,1.2216,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all, weighted by votes"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,51,125,1.2302,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.1, ""num_leaves"": 7, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.8, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,28,50,1.2326,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.1, ""num_leaves"": 31, ""min_data_in_leaf"": 20, ""feature_fraction"": 0.25, ""bagging_fraction"": 0.8, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,54,75,1.2456,"{""model"": ""trees"", ""features"": ""both"", ""training"": ""all"", ""learning_rate"": 0.1, ""num_leaves"": 31, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.1, ""bagging_fraction"": 0.5, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4
+trees,39,800,1.2535,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all"", ""learning_rate"": 0.02, ""num_leaves"": 31, ""min_data_in_leaf"": 200, ""feature_fraction"": 0.1, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,23,850,1.263,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all"", ""learning_rate"": 0.02, ""num_leaves"": 31, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.5, ""bagging_fraction"": 1.0, ""lambda_l2"": 10.0}",False,772652f e1265ca,0-4
+trees,13,100,1.2864,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all"", ""learning_rate"": 0.05, ""num_leaves"": 63, ""min_data_in_leaf"": 50, ""feature_fraction"": 0.5, ""bagging_fraction"": 0.5, ""lambda_l2"": 0.0}",False,772652f e1265ca,0-4
+trees,33,150,1.2892,"{""model"": ""trees"", ""features"": ""channels"", ""training"": ""all"", ""learning_rate"": 0.1, ""num_leaves"": 15, ""min_data_in_leaf"": 500, ""feature_fraction"": 0.25, ""bagging_fraction"": 1.0, ""lambda_l2"": 1.0}",False,772652f e1265ca,0-4

@@ -61,7 +61,7 @@ Order of work, changed on 30 December 2026: 0, 2, 3, 1, 4, 5, 6, 7, 10, 8, 9, 11
 
 - [x] **0. Setup.** Plan, references, vote tools with tests, job tool, first look.
 - [ ] **1. The votes.** Methods 1 in full, with intervals: noise floor, few against many, panels. Then simulations with known truth for H1, H2 and H3 (two groups of segments shaped like the first look, a simple model, at least twenty seeds). What they predict is written here with the date, before the experiments of milestones 5 to 7 start. No network needed.
-- [ ] **2. Signals and simple baselines.** Windows prepared on Kaggle, checks of the signals (gaps, flat channels, mains noise, wrong units), band power baselines, evaluation code with intervals.
+- [x] **2. Signals and simple baselines.** Windows prepared on Kaggle, checks of the signals (gaps, flat channels, mains noise, wrong units), band power baselines, evaluation code with intervals.
 - [ ] **3. First networks.** Both networks, tests for leaks (shuffled labels, patients in both sets), first cross-validation, list of the worst errors.
 - [ ] **4. A strong recipe.** Improve the strong network step by step on groups 0 to 4, write down what helped and what did not, then freeze it.
 - [ ] **5. Few votes or other cases?** Experiments for H1.
