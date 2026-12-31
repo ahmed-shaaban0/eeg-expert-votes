@@ -2,6 +2,7 @@
 
     --part linear                        class shares and the whole grid of the linear model
     --part linear --reverse              the same from the end, if one job cannot finish in time
+    --part linear --extra                only the settings added after the first grid
     --part trees --shard 1 --shards 4    random settings of the boosted trees until time runs out
     --part trees --config 7 --seed 1     one setting again with another seed
 
@@ -66,11 +67,27 @@ def load(path, limit=0):
     return table, {"channels": channels, "summary": summary, "both": np.c_[channels, summary]}
 
 
+MAIN = 3 + 3 * 8 * 3 * 3  # settings of the first linear grid, the further ones come after them
+
+
 def linear_grid():
     """Class shares for every choice of training rows, then the whole grid of the linear model."""
     grid = [{"model": "class shares", "training": t} for t in baselines.TRAINING]
     for name, penalty, training, clip in itertools.product(
         SETS, (1e-4, 3e-4, 1e-3, 3e-3, 1e-2, 3e-2, 1e-1, 3e-1), baselines.TRAINING, (3, 5, 10)
+    ):
+        grid.append(
+            {
+                "model": "linear",
+                "features": name,
+                "penalty": penalty,
+                "training": training,
+                "clip": clip,
+            }
+        )
+    # the best setting of the first grid had the smallest clip, so smaller ones were added
+    for name, penalty, training, clip in itertools.product(
+        ("summary", "both"), (1e-2, 3e-2, 1e-1, 3e-1), ("all", "many only"), (1, 2)
     ):
         grid.append(
             {
@@ -184,6 +201,7 @@ def main(arguments=None, path=None, out=Path()):
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--hours", type=float, default=1.5)
     parser.add_argument("--reverse", action="store_true", help="start at the end of the list")
+    parser.add_argument("--extra", action="store_true", help="only the further linear settings")
     parser.add_argument("--tiny", action="store_true", help="few windows, settings and trees")
     options = parser.parse_args(arguments)
     table, sets = load(path or signals_file(), limit=1500 if options.tiny else 0)
@@ -197,6 +215,8 @@ def main(arguments=None, path=None, out=Path()):
         settings = [settings[options.config]]
     else:
         settings = settings[options.shard :: options.shards]
+    if options.extra:
+        settings = settings[MAIN:]
     if options.reverse:
         settings = settings[::-1]
     if options.tiny:

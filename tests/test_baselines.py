@@ -7,6 +7,7 @@ import pandas as pd
 import pytest
 
 from eegvotes import VOTE_COLUMNS, baselines, features
+from eegvotes.jobs import baselines as job
 from eegvotes.signals import CHANNELS, STORED_RATE
 
 
@@ -108,3 +109,9 @@ def test_the_search_leaves_group_5_out_and_predicts_every_scored_recording(tmp_p
             predicted = np.load(out / file)
             assert predicted.shape[1:] == (30, 6)
             assert predicted.sum(-1) == pytest.approx(1, abs=1e-5)
+
+
+def test_the_further_settings_come_after_the_first_grid():
+    grid = job.linear_grid()
+    assert {s.get("clip") for s in grid[: job.MAIN]} == {None, 3, 5, 10}
+    assert {s["clip"] for s in grid[job.MAIN :]} == {1, 2}
