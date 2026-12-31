@@ -13,6 +13,7 @@ import pandas as pd
 import torch
 
 from eegvotes.evaluate import one_window_per_recording
+from eegvotes.jobs import signals_file
 from eegvotes.networks import AMPLITUDES, network_input
 from eegvotes.training import FOLDS
 
@@ -30,7 +31,7 @@ def measure(signals):
 
 
 def main(path=None, out=Path()):
-    path = path or next(Path("/kaggle/input").rglob("signals.npy"))
+    path = path or signals_file()
     windows = pd.read_csv(path.parent / "windows.csv")
     table = windows[windows.patient_group < FOLDS]
     rows = table.index.to_numpy()[one_window_per_recording(table)]

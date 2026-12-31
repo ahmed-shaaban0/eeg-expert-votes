@@ -8,7 +8,8 @@ Only numbers over all recordings or whole folds are written: NAME.csv with inter
 and NAME_runs.csv with one row for every training run. A setting counts only seeds with all folds.
 
 `single` is the mean score of the single seeds, `mean of seeds` the score of their mean prediction.
-Every setting is also compared with those named by --against, paired by patient.
+Every setting is also compared with those named by --against, paired by patient. With --trees the
+boosted trees of milestone 2 are one more setting with the name `trees`.
 """
 
 import argparse
@@ -69,11 +70,29 @@ def assemble(runs, scored):
     return found
 
 
-def collect(folders, windows, name, against=(), out=Path("results"), samples=evaluate.SAMPLES):
+def best_trees(folders, scored, search=Path("results/baselines_search.csv")):
+    """Predictions of the boosted trees of milestone 2 for every seed, best setting."""
+    table = pd.read_csv(search)
+    best = table[(table.model == "trees") & table.chosen].iloc[0]
+    found = {}
+    for folder in map(Path, folders):
+        if pd.read_csv(folder / "test.csv").eeg_id.tolist() != scored.eeg_id.tolist():
+            raise ValueError("the trees were scored on other recordings")
+        for file in folder.glob(f"trees_{best.config}_seed*.npy"):
+            steps = np.load(file)  # one prediction after every 25 trees
+            found[int(file.stem.split("seed")[1])] = steps[best["rounds"] // 25 - 1]
+    return dict(sorted(found.items()))
+
+
+def collect(
+    folders, windows, name, against=(), trees=(), out=Path("results"), samples=evaluate.SAMPLES
+):
     scored, runs = scored_table(windows), read_runs(folders)
     votes, patients = scored[list(VOTE_COLUMNS)].to_numpy(), scored.patient_id.to_numpy()
     groups = scored.patient_group.to_numpy()
     found = assemble(runs, scored)
+    if trees:
+        found["trees"] = best_trees(trees, scored)
     single = {setting: list(seeds.values()) for setting, seeds in found.items()}
     tables, folds = [], []
     for setting, predicted in single.items():
@@ -115,8 +134,9 @@ def main():
     parser.add_argument("--windows", required=True)
     parser.add_argument("--name", required=True)
     parser.add_argument("--against", nargs="*", default=[])
+    parser.add_argument("--trees", nargs="*", default=[], help="output of the best tree jobs")
     options = parser.parse_args()
-    result = collect(options.folders, options.windows, options.name, options.against)
+    result = collect(options.folders, options.windows, options.name, options.against, options.trees)
     print(result[result.metric.str.startswith(("kl", "cross"))].round(4).to_string(index=False))
 
 

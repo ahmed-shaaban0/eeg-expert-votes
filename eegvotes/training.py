@@ -52,9 +52,9 @@ class Settings:
 
 
 PRESETS = {
-    "small": Settings(epochs=15, second=15),
+    "small": Settings(epochs=10, second=10),
     "image": Settings(
-        network="tf_efficientnet_b0.ns_jft_in1k", epochs=6, second=8, batch=32, dropout=0.3
+        network="tf_efficientnet_b0.ns_jft_in1k", epochs=4, second=5, batch=32, dropout=0.3
     ),
 }
 
@@ -216,7 +216,7 @@ def run(table, signals, settings, fold, seed):
     torch.manual_seed(number)
     torch.backends.cudnn.deterministic, torch.backends.cudnn.benchmark = True, False
     model = networks.build(settings.network, settings.dropout, settings.pretrained)
-    model = model.to(signals.device)
+    model = model.to(signals.device, memory_format=torch.channels_last)
     steps = settings.steps or settings.epochs * len(rows) // settings.batch
     record = {
         "windows": len(rows),

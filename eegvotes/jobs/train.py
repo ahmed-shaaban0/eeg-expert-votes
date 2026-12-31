@@ -25,12 +25,9 @@ import numpy as np
 import pandas as pd
 import torch
 
+from eegvotes.jobs import signals_file
 from eegvotes.networks import network_input
 from eegvotes.training import FOLDS, read_settings, run
-
-
-def signals_file(root=Path("/kaggle/input")):
-    return next(root.rglob("signals.npy"))
 
 
 def load(path, device, low, high, every=1, batch=256):

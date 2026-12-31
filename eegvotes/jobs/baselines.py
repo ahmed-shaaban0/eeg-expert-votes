@@ -28,6 +28,7 @@ from threadpoolctl import threadpool_limits
 from eegvotes import VOTE_COLUMNS, baselines
 from eegvotes.evaluate import cross_entropy_rows, one_window_per_recording
 from eegvotes.features import features
+from eegvotes.jobs import signals_file
 
 FOLDS = 5  # patient groups 0 to 4, group 5 is the final test
 EVERY = 25  # trees between two stored predictions
@@ -43,10 +44,6 @@ def workers():
         initializer=threadpool_limits,
         initargs=(1,),
     )
-
-
-def signals_file(root=Path("/kaggle/input")):
-    return next(root.rglob("signals.npy"))
 
 
 def read_row(job):

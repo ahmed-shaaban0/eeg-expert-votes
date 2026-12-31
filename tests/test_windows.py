@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+import pytest
 
 from eegvotes import VOTE_COLUMNS
 from eegvotes.jobs import windows
@@ -51,3 +52,15 @@ def test_the_check_table_only_counts(tmp_path):
     assert check.windows.sum() == 4 and check.votes.sum() == 3 + 12 + 11 + 2
     assert check[~check.many].windows.sum() == 2
     assert not {"eeg_id", "patient_id"} & set(check.columns)
+
+
+def test_the_prepared_windows_are_not_looked_for_among_the_competition_files(tmp_path):
+    from eegvotes.jobs import signals_file
+
+    for name in ("competitions/x", "notebooks/y"):
+        (tmp_path / name).mkdir(parents=True)
+    (tmp_path / "competitions/x/signals.npy").touch()
+    with pytest.raises(FileNotFoundError):
+        signals_file(tmp_path)
+    (tmp_path / "notebooks/y/signals.npy").touch()
+    assert signals_file(tmp_path).parent.name == "y"
