@@ -98,6 +98,8 @@ def collect(
     for setting, predicted in single.items():
         used = " ".join(map(str, found[setting]))
         commits = " ".join(sorted({r["commit"][:7] for r in runs if r["name"] == setting}))
+        if setting == "trees":
+            commits = pd.read_csv("results/baselines.csv").commit[0]
         kinds = {"single": predicted}
         if len(predicted) > 1:
             kinds["mean of seeds"] = [np.mean(predicted, axis=0)]

@@ -13,9 +13,20 @@ The questions, hypotheses and milestones are in the [research plan](docs/plan.md
 
 ## Status
 
-Started on 30 December 2026. So far there are vote tools, a [first look at the label table](results/first_look.csv), the evaluation code and [simple baselines on band powers](results/baselines.csv). No network has been trained yet.
+Started on 30 December 2026. So far there are vote tools, a [first look at the label table](results/first_look.csv), the evaluation code, [simple baselines on band powers](results/baselines.csv) and [two first networks](results/networks.csv). The experiments for the questions above have not started.
 
-On recordings with at least ten votes, held-out patients, the class shares alone score a KL divergence of 0.86, a linear model on band powers 0.52 and boosted trees 0.46. These are cross-validation scores on the public data and cannot be compared directly with the published score on the hidden test.
+Scores on 4,956 recordings with at least ten votes, held-out patients in five folds, lower is better:
+
+| Model | KL score | 95 % interval |
+|---|---|---|
+| class shares | 0.857 | 0.820 to 0.894 |
+| linear model on band powers | 0.519 | 0.495 to 0.546 |
+| boosted trees on band powers | 0.459 | 0.431 to 0.488 |
+| small network from scratch | 0.281 | 0.265 to 0.297 |
+| signals as a picture, pretrained EfficientNet-B0 | 0.250 | 0.237 to 0.263 |
+| the same, mean of three seeds | 0.233 | 0.221 to 0.246 |
+
+These are cross-validation scores on the public data and cannot be compared directly with the published score on the hidden test. A network that is trained on shuffled votes learns nothing (0.949). If recordings instead of patients are held out, the small network looks better by 0.049 than it is, so the split by patients matters.
 
 What the first look showed:
 
@@ -49,7 +60,22 @@ python tools/kaggle_job.py fetch baselines-trees out/trees
 python -m eegvotes.collect_baselines out/linear out/trees --commit "$(git rev-parse --short HEAD)"
 ```
 
-The stored results came from more jobs: the trees in four parts (`--shard 0 --shards 4`) and the best setting of the trees with seeds 1 and 2.
+The stored results of the baselines came from more jobs: the trees in four parts (`--shard 0 --shards 4`) and the best setting of the trees with seeds 1 and 2.
+
+Every experiment with networks is one command with a list of settings, seeds and folds. A setting is the preset `small` or `image` with its changes, all of them are listed in `Settings` in `eegvotes/training.py`:
+
+```bash
+python tools/kaggle_job.py start train-image --module eegvotes.jobs.train --gpu --inputs windows \
+    --arguments="--settings image --seeds 0 1 2"
+python tools/kaggle_job.py start train-small --module eegvotes.jobs.train --gpu --inputs windows \
+    --arguments="--settings small small,shuffled=yes small,split=recordings --seeds 0 1 2"
+# when both jobs are complete
+python tools/kaggle_job.py fetch windows out/windows --only windows.csv
+python tools/kaggle_job.py fetch train-image out/image
+python tools/kaggle_job.py fetch train-small out/small
+python -m eegvotes.collect_networks out/image out/small --windows out/windows/windows.csv \
+    --name networks --against small
+```
 
 ## Licence
 
