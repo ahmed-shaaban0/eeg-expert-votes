@@ -5,7 +5,8 @@
 
 Takes the mean prediction of the seeds of one setting. NAME_classes.csv counts what the experts saw
 and what the network said. NAME_worst.csv compares the worst twentieth of the recordings with the
-others. Groups of fewer than `LEAST` recordings are put together, so no row describes a single one.
+others. Groups of fewer than `LEAST` recordings are put together and left out if they are still
+smaller, so no row describes a single recording.
 The list of the worst recordings itself is private and goes to --private.
 """
 
@@ -21,6 +22,7 @@ from eegvotes.votes import agreement, entropy, kl_rows, shares
 
 LEAST = 5
 WORST = 0.05
+RARE = ("too_large", "flat_channels")  # zero in most recordings, so a median says nothing
 
 
 def top_class(votes):
@@ -42,15 +44,16 @@ def by_class(experts, network, kl, patients):
         recordings=("kl", "size"), patients=("patient", "nunique"), kl=("kl", "mean")
     )
     result["share_of_total_kl"] = groups.kl.sum() / kl.sum()
-    return result.reset_index()
+    return result[result.recordings >= LEAST].reset_index()
 
 
 def describe(table, worst):
     """Median of every measure and share of every class, for the worst recordings and the others."""
     rows = []
     for name, part in (("worst", table[worst]), ("others", table[~worst])):
-        numbers = part.drop(columns=["experts", "patient_id"])
+        numbers = part.drop(columns=["experts", "patient_id", *RARE], errors="ignore")
         medians = {f"median {k}": v for k, v in numbers.median().items()}
+        measured = {f"share with {k}": (part[k] > 0).mean() for k in RARE if k in part}
         classes = {f"share {c}": (part.experts == c).mean() for c in (*CLASSES, "tie")}
         rows.append(
             {
@@ -60,6 +63,7 @@ def describe(table, worst):
                 "share_of_total_kl": part.kl.sum() / table.kl.sum(),
                 "wrong_class": (part.network_share_of_votes < part.largest_share).mean(),
                 **medians,
+                **measured,
                 **classes,
             }
         )
